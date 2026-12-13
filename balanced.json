@@ -1,0 +1,4 @@
+[
+  {"unit": "DEMO", "account": "CASH", "debit": "125.50"},
+  {"unit": "DEMO", "account": "OPENING_EQUITY", "credit": "125.50"}
+]
